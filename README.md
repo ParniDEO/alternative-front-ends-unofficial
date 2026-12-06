@@ -151,10 +151,8 @@ Mendel5 doesn't have time to add many frontends. I've forked this to add as many
 
 ### Twitter
 
-- [Nitter](https://github.com/zedeus/nitter): Alternative Twitter front-end - Lightweight, no ads, no tracking, no JavaScript required
-  - Official instance: [nitter.net](https://nitter.net)
-  - Public instances: https://github.com/zedeus/nitter/wiki/Instances
-  - Example: Troy Hunt on [Twitter](https://twitter.com/troyhunt) and [Nitter](https://nitter.net/troyhunt)
+- [Shitter](https://codeberg.org/shitter/shitter): Alternative Twitter front-end (Nitter fork) - Lightweight, no ads, no tracking, no JavaScript required
+  - Public instances: https://codeberg.org/shitter/shitter/wiki/Instances
 
 
 - [Harpy](https://github.com/robertodoering/harpy): Android, alternative front-end for Twitter, built with Flutter/Dart
