@@ -271,7 +271,7 @@ Mendel5 doesn't have time to add many frontends. I've forked this to add as many
 
 ### Bandcamp
 
-- [Tent](https://codeberg.org/sun/Tent): A simple alternative front-end for Bandcamp that does not require JavaScript and proxies all requests
+- [Tent](https://forgejo.sny.sh/sun/Tent): A simple alternative front-end for Bandcamp that does not require JavaScript and proxies all requests
 
 ### Twitch
 
