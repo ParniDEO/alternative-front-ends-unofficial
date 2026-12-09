@@ -297,9 +297,6 @@ Mendel5 doesn't have time to add many frontends. I've forked this to add as many
 
 ### Google Search
 
-- [Whoogle Search](https://github.com/benbusby/whoogle-search): A self-hosted, ad-free, privacy-respecting metasearch engine for Google
-  - Public instances: https://github.com/benbusby/whoogle-search#public-instances
-
 - [Searx](https://github.com/searx/searx): Searx is a free privacy-respecting internet metasearch engine which aggregates results from more than 70 search services. Users are neither tracked nor profiled. Additionally, searx can be used over Tor for online anonymity
   - Public instances: https://searx.space
 
@@ -308,6 +305,9 @@ Mendel5 doesn't have time to add many frontends. I've forked this to add as many
 - [LibreX](https://github.com/hnhx/librex): Privacy respecting free meta search engine (free as in freedom)
   - Small and simple meta search engine, fetches and anonymizes results from Google only, has API support, allows redirects to Invidious/ Bibliogram/ Nitter/ Libreddit
  
+- [Degoog](https://github.com/degoog-org/degoog): Degoog is a Self-hosted search engine aggregator that queries multiple engines and shows results in one place. (almost similar to SearXNG)
+  - Public instances: https://github.com/degoog-org/degoog/blob/main/PUBLIC_INSTANCES.md 
+
 - [Startpage](https://www.startpage.com/): Search engine that provides Google search results while protecting user privacy by not storing personal information or search data and removing all trackers.
  
 - [4get](https://git.lolcat.ca/lolcat/4get): A proxy search engine, some of them has captcha
